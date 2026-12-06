@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f7ff">
+  <meta name="description" content="Little Planet family support and privacy information.">
+  <title>Little Planet — Family Support</title>
+  <style>
+    :root{color-scheme:light;--ink:#27334b;--muted:#65718a;--blue:#596fe8;--mint:#dff7ee;--peach:#fff0df;--paper:#fff;--line:#e8edf6}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 4%,#e6f8f1 0,transparent 28rem),radial-gradient(circle at 95% 10%,#fff0df 0,transparent 25rem),#f7f9ff;color:var(--ink);font:17px/1.65 ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+    main{width:min(900px,calc(100% - 32px));margin:0 auto;padding:54px 0 70px}.brand{display:flex;align-items:center;gap:12px;color:var(--ink);font-size:18px;font-weight:800;letter-spacing:.02em}.star{display:grid;place-items:center;width:42px;height:42px;border-radius:15px;background:#fff4d6;color:#bd8a24;font-size:25px;box-shadow:0 5px 16px #d9dfec80}
+    .hero{position:relative;overflow:hidden;margin-top:24px;padding:clamp(30px,7vw,64px);border:1px solid #ffffffa6;border-radius:34px;background:linear-gradient(135deg,#fff 0%,#f4f4ff 58%,#eaf8f0 100%);box-shadow:0 18px 50px #6674a51a}
+    .hero:after{content:"🌙";position:absolute;right:7%;top:12%;font-size:clamp(50px,9vw,92px);filter:drop-shadow(0 8px 12px #d4c9a855)}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.hero h1{max-width:620px;margin:12px 0 16px;font-size:clamp(36px,7vw,62px);letter-spacing:-.04em;line-height:1.05}.hero p{max-width:580px;margin:0;color:var(--muted);font-size:19px}
+    .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:22px}.card{padding:26px;border:1px solid var(--line);border-radius:26px;background:var(--paper);box-shadow:0 9px 28px #5768940c}.card h2{margin:0 0 7px;font-size:22px;letter-spacing:-.02em}.card p{margin:7px 0;color:var(--muted)}.contact{display:inline-flex;align-items:center;gap:9px;margin-top:12px;padding:12px 16px;border-radius:999px;background:#eef0ff;color:#4255c7;font-weight:800;text-decoration:none}.contact:hover,.policy:hover{filter:brightness(.96)}.policy{display:inline-flex;margin-top:12px;padding:11px 15px;border:1px solid #dfe5f0;border-radius:999px;color:#4255c7;font-weight:750;text-decoration:none}.note{margin-top:20px;padding:15px 18px;border-radius:18px;background:var(--peach);color:#70562c;font-size:14px}.foot{margin-top:25px;color:#748099;font-size:13px}
+    @media(max-width:640px){main{padding-top:28px}.hero:after{right:6%;top:8%;opacity:.5}.grid{grid-template-columns:1fr}.card{padding:22px}.hero{border-radius:27px}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="star" aria-hidden="true">✦</span><span>little planet</span></div>
+    <section class="hero" aria-labelledby="welcome">
+      <div class="eyebrow">A cozy place for families</div>
+      <h1 id="welcome">A little window to a big, bright world.</h1>
+      <p>Little Planet is a family-controlled video experience for children. Grown-ups choose what goes into the feed, and videos wait for a tap to play.</p>
+    </section>
+    <div class="grid">
+      <section class="card" aria-labelledby="support-title">
+        <h2 id="support-title">Need a hand?</h2>
+        <p>For help, feedback, or a privacy question, contact the publisher. Please don’t include a child’s sensitive information in your message.</p>
+        <a class="contact" href="mailto:khapangisanzay@gmail.com">✉ &nbsp; khapangisanzay@gmail.com</a>
+      </section>
+      <section class="card" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Privacy, in plain language</h2>
+        <p>The current prototype keeps favorites and family settings in browser storage on the device. It has no account system, ads, analytics, comments, public profiles, or messaging.</p>
+        <a class="policy" href="privacy-policy.html">Read the privacy policy&nbsp; ↗</a>
+      </section>
+    </div>
+    <div class="note"><strong>Current status:</strong> Little Planet is a browser prototype. Its catalog currently starts with one sample short; families can add direct video streams they are authorized to use. Mobile store versions and their final data practices are still in development.</div>
+    <p class="foot">Published by Sanjaya Khapangi · <a href="privacy-policy.html">Privacy policy</a></p>
+  </main>
+</body>
+</html>
